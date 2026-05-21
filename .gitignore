@@ -1,0 +1,35 @@
+# Python build / cache
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE / editor
+.idea/
+.vscode/
+.claude/
+
+# Third-party runtimes (not redistributable, see README)
+NapCat.Shell/
+SealDice/
+
+# Private planning docs (Chinese internal notes)
+Documents/
+
+# Brand assets (optional, omitted from public release)
+Portrait/
+
+# Logs / runtime
+logs/
+*.log
+
+# Environment secrets
+.env
+.env.local
+
+# Legacy reference data superseded by current files
+SealDice-AI/coc_reference_library/old/
+
+# Source assets (PSD); keep only rendered PNG if needed
+*.psd
